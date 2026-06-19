@@ -1,0 +1,9 @@
+{
+  "name": "slop",
+  "version": "0.1.0",
+  "description": "Slop cleanup mode for AI agents. Smells like fake work.",
+  "author": {
+    "name": "filipores",
+    "url": "https://github.com/filipores"
+  }
+}

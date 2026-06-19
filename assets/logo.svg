@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Slop">
+  <rect width="256" height="256" rx="48" fill="#111111"/>
+  <path d="M56 173c-5-37 13-81 44-101 30-20 78-12 96 23 20 38 10 88-23 111-35 25-91 14-117-33z" fill="#f4f4f0"/>
+  <path d="M72 176c24 23 76 32 115 11" fill="none" stroke="#111111" stroke-width="14" stroke-linecap="round"/>
+  <path d="M84 91c-7-21 13-34 29-18M173 82c13-18 36-7 29 18" fill="none" stroke="#f4f4f0" stroke-width="16" stroke-linecap="round"/>
+  <path d="M92 116c12 10 26 10 38 0M151 116c12 10 26 10 38 0" fill="none" stroke="#111111" stroke-width="9" stroke-linecap="round"/>
+  <path d="M116 151c8-17 34-18 43 0" fill="none" stroke="#111111" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="78" cy="145" r="8" fill="#111111"/>
+  <circle cx="185" cy="145" r="7" fill="#111111"/>
+  <path d="M65 196c-16 10-19 26-5 31 15 5 29-8 27-26M177 204c-7 17 2 31 17 27 13-3 16-20 3-31" fill="#f4f4f0"/>
+</svg>

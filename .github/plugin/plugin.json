@@ -1,0 +1,8 @@
+{
+  "name": "slop",
+  "version": "0.1.0",
+  "description": "Slop cleanup mode for AI agents. Smells like fake work.",
+  "homepage": "https://github.com/filipores/slop",
+  "repository": "https://github.com/filipores/slop",
+  "license": "MIT"
+}

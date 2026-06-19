@@ -1,0 +1,2 @@
+description = "Run Slop review/fix/review loop"
+prompt = "Run slop-loop on the current diff. Review for concrete AI slop, apply only the smallest safe accepted behavior-preserving fixes, validate, and review again until clean, stopped, or capped. Do not remove business-safety, idempotency, retry, rate-limit, audit, or external API guards without explicit approval. Ask before broad architecture or public-contract changes."

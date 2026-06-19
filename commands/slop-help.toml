@@ -1,0 +1,2 @@
+description = "Show Slop command and scan-lens quick reference"
+prompt = "Show slop-help: concise command list, scan lens, keep list, stop command, and accepted slop marker format."

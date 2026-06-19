@@ -1,0 +1,2 @@
+description = "Review changes for concrete Slop findings"
+prompt = "Review the current code changes for concrete AI slop only. Report only; do not edit. Flag unnecessary wrappers/indirection, speculative config/flags/fallbacks/deps, generic comments/logs/names, fake robustness, duplicated transforms, test theater, and broad refactors not forced by the task. Do not flag safety guards, idempotency, retries, audit trails, external API validation, clear regression tests, or consistent local patterns. End with `Clean` if there are no evidence-backed findings."

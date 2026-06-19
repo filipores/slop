@@ -1,0 +1,2 @@
+description = "Set or report Slop mode (on/off/status)"
+prompt = "Switch to slop {{args}} mode. If no argument is specified, turn slop on. Slop asks: is this real work, or just residue? Scan for artificial, overbuilt, speculative code after changes; preserve behavior and keep safety guards."

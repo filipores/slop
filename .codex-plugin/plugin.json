@@ -1,0 +1,30 @@
+{
+  "name": "slop",
+  "version": "0.1.0",
+  "description": "Slop cleanup mode for AI agents. Smells like fake work.",
+  "author": {
+    "name": "filipores",
+    "url": "https://github.com/filipores"
+  },
+  "homepage": "https://github.com/filipores/slop",
+  "repository": "https://github.com/filipores/slop",
+  "license": "MIT",
+  "keywords": ["code-review", "refactor", "cleanup", "agentic-coding", "slop"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Slop",
+    "shortDescription": "Smells like fake work",
+    "longDescription": "Scans code changes for artificial, overbuilt, speculative AI residue and trims only what is safe to trim.",
+    "developerName": "filipores",
+    "category": "Productivity",
+    "capabilities": ["Instructions", "Lifecycle hooks"],
+    "websiteURL": "https://github.com/filipores/slop",
+    "defaultPrompt": [
+      "Use Slop mode for this task.",
+      "Review this diff for AI slop.",
+      "Is this real work, or just residue?"
+    ],
+    "brandColor": "#111111",
+    "logo": "./assets/logo.svg"
+  }
+}

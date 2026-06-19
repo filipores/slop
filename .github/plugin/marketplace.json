@@ -1,0 +1,6 @@
+{
+  "name": "slop",
+  "displayName": "Slop",
+  "description": "Slop cleanup mode for AI agents. Smells like fake work.",
+  "repository": "https://github.com/filipores/slop"
+}

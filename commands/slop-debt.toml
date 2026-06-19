@@ -1,0 +1,2 @@
+description = "Harvest accepted Slop markers"
+prompt = "Harvest every accepted slop marker in this repository. Grep for comment markers, skipping node_modules/.git/build output. Expected marker: `slop: accepted, <reason>; trigger: <when to remove>`. Group by file, tag no-reason/no-trigger/expired-trigger when obvious, and end with marker counts plus the first safe cleanup candidate. Report only; change nothing."

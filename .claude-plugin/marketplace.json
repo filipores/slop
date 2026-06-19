@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "slop",
+  "description": "Slop cleanup mode for AI agents. Smells like fake work.",
+  "owner": {
+    "name": "filipores",
+    "url": "https://github.com/filipores"
+  },
+  "plugins": [
+    {
+      "name": "slop",
+      "description": "Scans code changes for artificial, overbuilt, speculative AI residue and trims only what is safe to trim.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
